@@ -100,3 +100,15 @@ footer{
     background: var(--green) !important;
 }
 
+/* Dành cho thiết bị di động */
+@media (max-width: 767.98px) {
+    .hero-img {
+        height: 50vh; /* Chỉ chiếm nửa màn hình điện thoại */
+        object-fit: cover;
+    }
+
+    /* Tùy chỉnh thêm để logo và menu không bị dính sát mép */
+    .navbar-brand img {
+        max-height: 40px;
+    }
+}
